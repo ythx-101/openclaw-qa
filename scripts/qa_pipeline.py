@@ -8,6 +8,10 @@ generates answers (Gemini), outputs JSON for static site.
 Usage:
     python3 qa_pipeline.py --urls tweets.txt --output qa_data.json
     python3 qa_pipeline.py --url "https://x.com/YuLin807/status/123" --output qa_data.json
+
+Environment variables (optional):
+    TWEET_FETCHER   path to x-tweet-fetcher's fetch_tweet.py
+    MONITOR_SCRIPT  path to x-monitor's monitor.py
 """
 
 import json
@@ -24,9 +28,10 @@ from zoneinfo import ZoneInfo
 
 
 # Paths
-TWEET_FETCHER = "/root/github-repos/x-tweet-fetcher/scripts/fetch_tweet.py"
-MONITOR_SCRIPT = "/tmp/x-monitor/scripts/monitor.py"
-OUTPUT_DIR = Path("/root/openclaw-qa/data")
+TWEET_FETCHER = os.environ.get(
+    "TWEET_FETCHER", "/root/github-repos/x-tweet-fetcher/scripts/fetch_tweet.py"
+)
+MONITOR_SCRIPT = os.environ.get("MONITOR_SCRIPT", "/tmp/x-monitor/scripts/monitor.py")
 
 
 def run_cmd(cmd, timeout=60):

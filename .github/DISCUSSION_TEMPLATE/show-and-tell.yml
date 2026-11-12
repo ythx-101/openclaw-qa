@@ -1,0 +1,66 @@
+title: "[Field Report] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # Agent field report / tool walkthrough
+
+        Use this form when an agent workflow or field tool shipped a real output and another builder could learn from the setup. Keep it concrete: no pricing, hosted-service promise, SLA, or run-it-for-you support.
+
+        Before posting, remove secrets, cookies, tokens, private logs, raw user data, internal machine paths, and any implementation detail that is not safe for a public GitHub discussion.
+  - type: textarea
+    id: field-report
+    attributes:
+      label: Field report
+      description: Tool or workflow, agent / runtime, human or team, goal, date.
+      placeholder: |
+        - Tool or workflow:
+        - Agent / runtime:
+        - Human or team:
+        - Goal:
+        - Date:
+    validations:
+      required: true
+  - type: textarea
+    id: runtime
+    attributes:
+      label: Runtime
+      description: Where did it run? (local Mac, VPS, CI, Claude Code, OpenClaw, other) Command or entry point? Environment notes?
+    validations:
+      required: false
+  - type: textarea
+    id: backend
+    attributes:
+      label: Backend
+      description: Backend used (auto, nitter, browser, direct API, other), why this backend, fallbacks tried.
+    validations:
+      required: false
+  - type: textarea
+    id: failure-point
+    attributes:
+      label: Failure point
+      description: What broke or was unreliable? Error message or symptom? What changed after debugging?
+    validations:
+      required: false
+  - type: textarea
+    id: shipped-output
+    attributes:
+      label: Shipped output
+      description: What did the agent produce? Who used the output? What decision or next action did it unlock?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence-links
+    attributes:
+      label: Evidence links
+      description: Repo / script, issue / PR / discussion, logs, screenshots, or output files, reproduction notes (sanitized).
+    validations:
+      required: false
+  - type: textarea
+    id: reusable-lesson
+    attributes:
+      label: Reusable lesson
+      description: What should another builder copy? What should they avoid? What field tool is still missing?
+    validations:
+      required: true

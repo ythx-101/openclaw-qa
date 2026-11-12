@@ -4,7 +4,7 @@
 
 set -e
 
-REPO_DIR="/root/github-repos/openclaw-qa"
+REPO_DIR="${REPO_DIR:-$(cd "$(dirname "$0")" && pwd)}"
 HTML_FILE="$REPO_DIR/index.html"
 
 cd "$REPO_DIR"

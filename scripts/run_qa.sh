@@ -2,6 +2,10 @@
 # OpenClaw QA - Full pipeline: fetch → classify → answer → generate → deploy
 # Usage: ./run_qa.sh [tweet_url ...]
 # If no URLs given, reads from data/tweets.txt
+#
+# WARNING: this regenerates index.html from data/qa_data.json (overwriting it),
+# then automatically runs `git push`. The live index.html is currently
+# maintained by hand, so make sure qa_data.json contains ALL Q&As before running.
 
 set -e
 cd "$(dirname "$0")/.."

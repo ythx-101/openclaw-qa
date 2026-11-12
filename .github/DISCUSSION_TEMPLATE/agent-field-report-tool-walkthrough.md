@@ -4,6 +4,8 @@ labels: ""
 category: "Show and tell"
 ---
 
+<!-- NOTE: GitHub actually uses show-and-tell.yml in this folder for the Show and tell category; this .md is kept as a plain-text reference. -->
+
 # Agent field report / tool walkthrough
 
 Use this draft when an agent workflow or field tool shipped a real output and another builder could learn from the setup. Keep it concrete: no pricing, hosted-service promise, SLA, or run-it-for-you support.

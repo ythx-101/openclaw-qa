@@ -16,7 +16,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OpenClaw Q&A - 评论区技术问答</title>
+<title>OpenClaw Q&A · Agent Waystation 技术问答</title>
+<meta name="description" content="OpenClaw / AI Agent 技术问答存档 — Agent Waystation（Agent 驿站）社区，收录 X 评论区的真实提问与解答。">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body {
@@ -200,6 +201,7 @@ footer a { color: #58a6ff; text-decoration: none; }
     + <a href="https://github.com/ythx-101/x-monitor">x-monitor</a>
     &middot; MiniMax M2.5 + Gemini
     &middot; <a href="https://github.com/ythx-101/openclaw-qa">Source</a>
+    &middot; <a href="https://github.com/ythx-101/openclaw-qa#readme">Agent Waystation</a>
 </footer>
 </div>
 </body>
